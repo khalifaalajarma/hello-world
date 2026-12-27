@@ -13,3 +13,9 @@
 
 Reviewed by: Omar Hasan
 Reviewed by: Suliman Ramzi
+
+## Lab Session 2 Answers
+
+- **Part 5 (Check yourself):** If you run `pip freeze` without activating the virtual environment, it lists all globally installed Python packages on the machine instead of only the project's dependencies, cluttering `requirements.txt` and making reproduction harder.
+- **Part 6 (Check yourself):** `pyproject.toml` records the allowed version range (e.g., `^3.1.2`) to allow safe updates while stopping before the next major version to avoid breaking changes. `poetry.lock` and `requirements.txt` record the exact installed versions, with `poetry.lock` also capturing all transitive (sub) dependencies for exact environment reproduction.
+- **Part 7 (Check yourself):** Fixing a small bug in `greet` raises the version to `0.1.1` (a patch/bug-fix bump under Semantic Versioning, since it does not break backwards compatibility or add new features).
